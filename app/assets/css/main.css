@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #112419;
+    background-color: #ffffff;
+  }
+}
+
+.font-serif-accent {
+  font-family: 'Fraunces', Georgia, serif;
+}
