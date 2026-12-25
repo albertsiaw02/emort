@@ -29,17 +29,15 @@
             <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/80 via-emerald-950/20 to-transparent" />
             <div class="absolute bottom-4 left-5 right-5 flex items-center justify-between">
               <h3 class="text-xl font-bold text-white">{{ pillar.title }}</h3>
-              <a
-                :href="pillar.link"
-                target="_blank"
-                rel="noopener noreferrer"
+              <NuxtLink
+                :to="pillar.link"
                 aria-label="Learn more"
                 class="w-9 h-9 rounded-full bg-lime-400 text-emerald-950 flex items-center justify-center shrink-0 group-hover:bg-lime-300 transition-colors"
               >
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M7 17L17 7M17 7H8M17 7v9" />
                 </svg>
-              </a>
+              </NuxtLink>
             </div>
           </div>
 
@@ -47,17 +45,15 @@
             <p class="text-sm text-emerald-950/80 leading-relaxed mb-5">
               {{ pillar.description }}
             </p>
-            <a
-              :href="pillar.link"
-              target="_blank"
-              rel="noopener noreferrer"
+            <NuxtLink
+              :to="pillar.link"
               class="inline-flex items-center gap-1.5 text-sm font-bold text-emerald-800 hover:text-emerald-950 transition-colors"
             >
               <span>Learn More</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
               </svg>
-            </a>
+            </NuxtLink>
           </div>
         </article>
       </div>

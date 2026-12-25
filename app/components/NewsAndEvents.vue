@@ -5,17 +5,15 @@
         <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">
           News &amp; Events
         </h2>
-        <a
-          href="https://emortschoolcomplex.com/"
-          target="_blank"
-          rel="noopener noreferrer"
+        <NuxtLink
+          to="/news"
           class="inline-flex items-center gap-1.5 text-sm font-bold text-emerald-800 hover:text-emerald-950 transition-colors"
         >
           <span>All news</span>
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
           </svg>
-        </a>
+        </NuxtLink>
       </div>
 
       <!-- 3 Cards matching UI reference with green border, cutout notches & text underneath -->
@@ -45,17 +43,15 @@
 
             <!-- Bottom-right cutout notch with circular arrow button -->
             <div class="absolute bottom-0 right-0 bg-white pt-2.5 pl-2.5 rounded-tl-2xl">
-              <a
-                href="https://emortschoolcomplex.com/"
-                target="_blank"
-                rel="noopener noreferrer"
+              <NuxtLink
+                to="/news"
                 :aria-label="`Read ${item.headline}`"
                 class="w-10 h-10 rounded-full bg-emerald-950 group-hover:bg-lime-400 text-white group-hover:text-emerald-950 flex items-center justify-center transition-colors"
               >
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
-              </a>
+              </NuxtLink>
             </div>
           </div>
 

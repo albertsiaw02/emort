@@ -42,14 +42,12 @@
         <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-emerald-950/75">
           <span class="font-semibold text-emerald-950">Admission Year: {{ admissionYear }}</span>
           <span aria-hidden="true">•</span>
-          <a
-            href="https://emortschoolcomplex.com/"
-            target="_blank"
-            rel="noopener noreferrer"
+          <NuxtLink
+            to="/admissions"
             class="underline font-semibold text-emerald-800 hover:text-emerald-950"
           >
-            Download Admission Form (PDF)
-          </a>
+            View Admission Details
+          </NuxtLink>
         </div>
       </div>
     </div>
