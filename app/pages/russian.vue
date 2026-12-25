@@ -9,8 +9,8 @@
     <!-- Section 1: Lecturers Visit (Text left, Parallax Sharp-Edged Image right) -->
     <section class="py-16 sm:py-24 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <div class="lg:col-span-6 space-y-5 text-sm sm:text-base text-emerald-950/80 leading-relaxed">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div class="md:col-span-6 space-y-5 text-sm sm:text-base text-emerald-950/80 leading-relaxed">
             <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 tracking-tight">
               Russian Language Lecturers Visit E-Mort School, Encourage Language Learning
             </h2>
@@ -23,14 +23,14 @@
             <p>
               The children impressed the guests with their proficiency in Russian, showcasing their skills through songs, object identification, alphabet recitation, and more. The visitors presented gifts and learning materials to the school to support language instruction. Professor Alexander Preko, founder and director of the school, encouraged the pupils to actively engage in language learning, highlighting its benefits in the modern world. This visit aimed to strengthen cultural ties and promote language education between Ghana and Russia.
             </p>
+          </div>
 
           <!-- Parallax Sharp-Edged Image -->
-          <div class="lg:col-span-6 lg:sticky lg:top-24">
+          <div class="md:col-span-6 md:sticky md:top-24 self-start">
             <div class="overflow-hidden shadow-lg aspect-[4/3] bg-emerald-900">
-              <img :src="visitImg" alt="Russian Language Lecturers Visit E-Mort School" class="w-full h-full object-cover" />
+              <img :src="visitImg" alt="Russian Language Lecturers Visit E-Mort School" class="w-full h-full object-cover object-center" />
             </div>
           </div>
-        </div>
         </div>
       </div>
     </section>
@@ -38,14 +38,14 @@
     <!-- Section 2: Russian Language Initiative (Parallax Sharp-Edged Image left, Text right) -->
     <section class="py-16 sm:py-24 bg-[#f7f6f1]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <div class="lg:col-span-6 order-2 lg:order-1 lg:sticky lg:top-24">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div class="md:col-span-6 order-2 md:order-1 md:sticky md:top-24 self-start">
             <div class="overflow-hidden shadow-lg aspect-[4/3] bg-emerald-900">
-              <img :src="initiativeImg" alt="Russian Language Initiative at Emort" class="w-full h-full object-cover" />
+              <img :src="initiativeImg" alt="Russian Language Initiative at Emort" class="w-full h-full object-cover object-center" />
             </div>
           </div>
 
-          <div class="lg:col-span-6 order-1 lg:order-2 space-y-5 text-sm sm:text-base text-emerald-950/80 leading-relaxed">
+          <div class="md:col-span-6 order-1 md:order-2 space-y-5 text-sm sm:text-base text-emerald-950/80 leading-relaxed">
             <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950 tracking-tight">
               Our Russian Language Initiative
             </h2>
