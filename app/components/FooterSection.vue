@@ -7,10 +7,10 @@
         <div>
           <h3 class="text-sm font-bold text-white mb-4">School</h3>
           <ul class="space-y-2.5 text-sm text-white/80">
-            <li><a href="#about" class="hover:text-white transition-colors">About us</a></li>
-            <li><a href="#team" class="hover:text-white transition-colors">Our Team</a></li>
-            <li><a href="#faq" class="hover:text-white transition-colors">FAQs</a></li>
-            <li><a href="#visit-us" class="hover:text-white transition-colors">Contact</a></li>
+            <li><NuxtLink to="/about" class="hover:text-white transition-colors">About us</NuxtLink></li>
+            <li><NuxtLink to="/staff" class="hover:text-white transition-colors">Our Team</NuxtLink></li>
+            <li><NuxtLink to="/admissions" class="hover:text-white transition-colors">FAQs</NuxtLink></li>
+            <li><NuxtLink to="/contact" class="hover:text-white transition-colors">Contact</NuxtLink></li>
           </ul>
         </div>
 
@@ -18,10 +18,10 @@
         <div>
           <h3 class="text-sm font-bold text-white mb-4">Programs</h3>
           <ul class="space-y-2.5 text-sm text-white/80">
-            <li><a href="#programs" class="hover:text-white transition-colors">School Life</a></li>
-            <li><a href="#programs" class="hover:text-white transition-colors">Academics</a></li>
-            <li><a href="#programs" class="hover:text-white transition-colors">Extracurriculars</a></li>
-            <li><a href="#why-emort" class="hover:text-white transition-colors">French &amp; Russian</a></li>
+            <li><NuxtLink to="/academics" class="hover:text-white transition-colors">Academics</NuxtLink></li>
+            <li><NuxtLink to="/french" class="hover:text-white transition-colors">French Program</NuxtLink></li>
+            <li><NuxtLink to="/russian" class="hover:text-white transition-colors">Russian Program</NuxtLink></li>
+            <li><NuxtLink to="/gallery" class="hover:text-white transition-colors">School Life</NuxtLink></li>
           </ul>
         </div>
 
@@ -29,10 +29,10 @@
         <div>
           <h3 class="text-sm font-bold text-white mb-4">Admissions</h3>
           <ul class="space-y-2.5 text-sm text-white/80">
-            <li><a href="#how-to-apply" class="hover:text-white transition-colors">How to Apply</a></li>
-            <li><a href="#day-at-emort" class="hover:text-white transition-colors">A Day at Emort</a></li>
-            <li><a href="#gallery" class="hover:text-white transition-colors">Gallery</a></li>
-            <li><a href="#news" class="hover:text-white transition-colors">News &amp; Events</a></li>
+            <li><NuxtLink to="/admissions" class="hover:text-white transition-colors">How to Apply</NuxtLink></li>
+            <li><NuxtLink to="/academics" class="hover:text-white transition-colors">A Day at Emort</NuxtLink></li>
+            <li><NuxtLink to="/gallery" class="hover:text-white transition-colors">Gallery</NuxtLink></li>
+            <li><NuxtLink to="/news" class="hover:text-white transition-colors">News &amp; Events</NuxtLink></li>
           </ul>
         </div>
 
@@ -40,10 +40,10 @@
         <div>
           <h3 class="text-sm font-bold text-white mb-4">Community</h3>
           <ul class="space-y-2.5 text-sm text-white/80">
-            <li><a href="#parents-voices" class="hover:text-white transition-colors">Parents’ Voices</a></li>
-            <li><a href="#why-emort" class="hover:text-white transition-colors">Faith-Based Values</a></li>
-            <li><a href="#why-emort" class="hover:text-white transition-colors">Safe Preschool</a></li>
-            <li><a href="#visit-us" class="hover:text-white transition-colors">Book a Tour</a></li>
+            <li><NuxtLink to="/#parents-voices" class="hover:text-white transition-colors">Parents’ Voices</NuxtLink></li>
+            <li><NuxtLink to="/about" class="hover:text-white transition-colors">Our History</NuxtLink></li>
+            <li><NuxtLink to="/admissions" class="hover:text-white transition-colors">Safe Preschool</NuxtLink></li>
+            <li><NuxtLink to="/contact" class="hover:text-white transition-colors">Book a Tour</NuxtLink></li>
           </ul>
         </div>
 
@@ -66,17 +66,15 @@
         </div>
 
         <div class="flex items-center gap-3 shrink-0">
-          <a
-            href="https://emortschoolcomplex.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Emort Website"
+          <NuxtLink
+            to="/"
+            aria-label="Emort Home"
             class="w-9 h-9 rounded-full bg-white text-[#155233] hover:bg-lime-300 flex items-center justify-center transition-colors"
           >
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" />
             </svg>
-          </a>
+          </NuxtLink>
           <a
             href="https://wa.me/233547485881"
             target="_blank"

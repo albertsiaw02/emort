@@ -56,6 +56,12 @@
           <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 absolute left-0 top-full pt-2 w-44">
             <div class="bg-white rounded-xl shadow-lg border border-emerald-950/10 py-1.5 text-emerald-950">
               <NuxtLink
+                to="/academics"
+                class="block px-4 py-2 text-sm font-medium hover:bg-emerald-50 hover:text-emerald-800"
+              >
+                Overview
+              </NuxtLink>
+              <NuxtLink
                 to="/french"
                 class="block px-4 py-2 text-sm font-medium hover:bg-emerald-50 hover:text-emerald-800"
               >
@@ -72,13 +78,13 @@
         </div>
 
         <NuxtLink
-          to="/#how-to-apply"
+          to="/admissions"
           :class="['transition-colors hover:text-lime-500', scrolled ? 'text-emerald-950/80' : 'text-white/90']"
         >
           Admissions
         </NuxtLink>
         <NuxtLink
-          to="/#team"
+          to="/staff"
           :class="['transition-colors hover:text-lime-500', scrolled ? 'text-emerald-950/80' : 'text-white/90']"
         >
           Team
@@ -90,17 +96,17 @@
           Gallery
         </NuxtLink>
         <NuxtLink
-          to="/#faq"
+          to="/news"
           :class="['transition-colors hover:text-lime-500', scrolled ? 'text-emerald-950/80' : 'text-white/90']"
         >
-          FAQ
+          News
         </NuxtLink>
       </nav>
 
       <!-- Desktop CTAs -->
       <div class="hidden lg:flex items-center gap-3 shrink-0">
-        <a
-          href="#visit-us"
+        <NuxtLink
+          to="/contact"
           :class="[
             'px-4 py-2 rounded-full text-sm font-semibold transition-all',
             scrolled
@@ -109,9 +115,9 @@
           ]"
         >
           Visit Us
-        </a>
-        <a
-          href="#how-to-apply"
+        </NuxtLink>
+        <NuxtLink
+          to="/admissions"
           :class="[
             'px-4 py-2 rounded-full text-sm font-semibold border transition-all',
             scrolled
@@ -120,7 +126,7 @@
           ]"
         >
           Apply Now
-        </a>
+        </NuxtLink>
       </div>
 
       <!-- Mobile Menu Button -->
